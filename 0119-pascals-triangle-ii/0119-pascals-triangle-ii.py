@@ -10,8 +10,7 @@ class Solution:
             ans = [1]
             for i in range(len(res)-1):
                 ans.append(res[i] + res[i+1])
-            ans.append(1)
-            return ans
+            return ans + [1]
         return fun(rowIndex)
         
 
