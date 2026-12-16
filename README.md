@@ -64,6 +64,7 @@
 | [2050-parallel-courses-iii](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2101-detonate-the-maximum-bombs](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2101-detonate-the-maximum-bombs/) | Medium |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2426-number-of-pairs-satisfying-inequality/) | Hard |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -125,6 +126,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0959-regions-cut-by-slashes](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -479,6 +481,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
