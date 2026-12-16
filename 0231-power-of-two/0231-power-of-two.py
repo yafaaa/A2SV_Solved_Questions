@@ -1,8 +1,13 @@
-import math
 class Solution:
     def isPowerOfTwo(self, n: int) -> bool:
-        if n < 1:
-            return False
-        e = int(math.log(n, 2))
-        return  2 ** e == n
+        
+        def fun(n):
+            if n == 1:
+                return True
+            if n % 2 or n < 1:
+                return False
+            return fun(n//2)
+
+        return fun(n)
+        
         
