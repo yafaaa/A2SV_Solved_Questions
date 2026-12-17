@@ -197,6 +197,7 @@
 | [0210-course-schedule-ii](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0337-house-robber-iii](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0337-house-robber-iii/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0463-island-perimeter](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0463-island-perimeter/) | Easy |
 | [0547-number-of-provinces](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0547-number-of-provinces/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
@@ -480,6 +481,7 @@
 | ------- | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
 ## Game Theory
@@ -535,4 +537,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 <!---LeetCode Topics End-->
