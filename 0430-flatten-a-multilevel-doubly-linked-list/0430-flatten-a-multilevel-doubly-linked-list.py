@@ -18,7 +18,7 @@ class Solution:
             kid.prev = curr
             while kid:
                 if kid.child:
-                    fun(kid)
+                    kid = fun(kid)
                 if not kid.next:
                     break
                 kid = kid.next
@@ -26,6 +26,7 @@ class Solution:
             if nxt:
                 nxt.prev = kid
             curr.child = None
+            return kid
 
         curr = head
         while curr:
