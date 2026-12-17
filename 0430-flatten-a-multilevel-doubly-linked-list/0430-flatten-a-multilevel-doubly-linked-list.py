@@ -11,26 +11,28 @@ class Node:
 class Solution:
     def flatten(self, head: 'Optional[Node]') -> 'Optional[Node]':
         
-        def fun(curr):
-            nxt = curr.next
-            kid = curr.child
-            curr.next = kid
-            kid.prev = curr
-            while kid:
-                if kid.child:
-                    kid = fun(kid)
-                if not kid.next:
-                    break
-                kid = kid.next
-            kid.next = nxt
-            if nxt:
-                nxt.prev = kid
-            curr.child = None
-            return kid
+        def dfs(curr):
+            tail = curr
+            while curr:
+                nxt = curr.next
+                if curr.child:
+                    kid = curr.child
+                    kid_tail = dfs(kid)
+                    #link curr to child
+                    curr.next = kid
+                    kid.prev = curr
+                    curr.child = None
+                    #link kid_tail to nxt
+                    kid_tail.next = nxt
+                    if nxt:
+                        nxt.prev = kid_tail
+                    tail = kid_tail
+                else:
+                    tail = curr
 
-        curr = head
-        while curr:
-            if curr.child:
-                fun(curr)
-            curr = curr.next
+                curr = nxt
+            return tail
+        dfs(head)
         return head
+
+                
