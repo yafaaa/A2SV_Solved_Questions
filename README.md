@@ -428,6 +428,7 @@
 | [0139-word-break](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0139-word-break/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0344-reverse-string](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0344-reverse-string/) | Easy |
+| [0394-decode-string](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0394-decode-string/) | Medium |
 | [0412-fizz-buzz](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0412-fizz-buzz/) | Easy |
 | [0415-add-strings](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0415-add-strings/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0434-number-of-segments-in-a-string/) | Easy |
@@ -465,6 +466,7 @@
 | [0231-power-of-two](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0342-power-of-four/) | Easy |
+| [0394-decode-string](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0394-decode-string/) | Medium |
 | [0509-fibonacci-number](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0509-fibonacci-number/) | Easy |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Memoization
@@ -534,6 +536,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0394-decode-string](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0394-decode-string/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
