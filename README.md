@@ -463,6 +463,7 @@
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0206-reverse-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0342-power-of-four/) | Easy |
@@ -485,6 +486,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0203-remove-linked-list-elements/) | Easy |
+| [0206-reverse-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [2487-remove-nodes-from-linked-list](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/yafaaa/A2SV_Solved_Questions/tree/main/3217-delete-nodes-from-linked-list-present-in-array/) | Medium |
